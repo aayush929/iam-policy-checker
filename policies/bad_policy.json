@@ -1,0 +1,23 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "FullAdmin",
+      "Effect": "Allow",
+      "Action": "*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "AllOfS3",
+      "Effect": "Allow",
+      "Action": "s3:*",
+      "Resource": "*"
+    },
+    {
+      "Sid": "ManageUsers",
+      "Effect": "Allow",
+      "Action": ["iam:CreateUser", "iam:DeleteUser"],
+      "Resource": "arn:aws:iam::123456789012:user/*"
+    }
+  ]
+}
